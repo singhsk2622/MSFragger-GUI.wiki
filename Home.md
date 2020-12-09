@@ -1,0 +1,4 @@
+Welcome to the MSFragger-GUI wiki!
+Hi 
+I ran MSFragger -LFQ-MBR script, which went through fine. I have some question on output file. I get three different output intensity for same samples (total , Unique and razor intensity). As i am used to see LFQ intensity (normalized) in MaxQuant so i am wondering which one is LFQ intensity.  i see all same value in all three different form of intensity so i am wondering if my LFQ-MBR script did not run properly? it would be good if someone can explain output file bit for me.
+Is it possible to get different samples intensity align beside each other (samples1 intensity, sample2 intensity, sample3 intensity and then sample1 razor intensity, sample2 razor intensity.....) rather than scattered. This will help us for further analysis in perseus.        
